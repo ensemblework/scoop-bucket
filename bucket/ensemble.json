@@ -1,17 +1,17 @@
 {
-  "version": "0.9.16",
+  "version": "0.9.17",
   "description": "Ensemble CLI: run tasks assigned from ensemblework.com on your computer, and connect your editor to Ensemble over MCP.",
   "homepage": "https://ensemblework.com/download",
   "license": "FSL-1.1-MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.16/ensemble-cli-0.9.16-windows-x64.zip",
-      "hash": "6fc827ee6a17fce2bcb7a3134aecb7cc24883cbbfee31af403ffc7fb2c18b1d5",
+      "url": "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.17/ensemble-cli-0.9.17-windows-x64.zip",
+      "hash": "4818e06cb6c621097643bb49bad0fbc4ea77af1c4ed381aec0e728036ad9f252",
       "extract_dir": "ensemble"
     },
     "arm64": {
-      "url": "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.16/ensemble-cli-0.9.16-windows-arm64.zip",
-      "hash": "eb423522393721acea94046a842e022e0ea9522fb797b1764fadf0c6c2faa0c7",
+      "url": "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.17/ensemble-cli-0.9.17-windows-arm64.zip",
+      "hash": "c3ac240cb8b9c804b33c9bf4727186c4c146967ca2367952a93b7e43df5c21bc",
       "extract_dir": "ensemble"
     }
   },
